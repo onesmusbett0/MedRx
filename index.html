@@ -21,6 +21,7 @@
             color: var(--primary);
             font-family: var(--font-body);
             overflow-y: hidden;
+            padding: 0 140px;
         }
         nav{
             display: flex;
@@ -82,13 +83,14 @@
         }
         #right-div{
             position: relative;
+           
         }
-        #ink-card{
+        #ink-card, #white-card{
             background-color: var(--primary);
             color: #fff;
             padding: 0px 18px;
-            width: 400px;
-            height: 139px;
+            width: 320px;
+            height: 100px;
             display: flex;
             align-items: center;
             gap: 40px;
@@ -100,8 +102,15 @@
             transition: all ease-in-out 0.2s;
 
         }
-        #ink-card div p{
-            font-size: 18px;
+        #white-card{
+            background-color: white;
+            color: var(--primary);
+            top: 500px;
+            left: 300px;
+
+        }
+        #ink-card div p, #white-card div p{
+            font-size: 14px;
             padding: 0;
             margin: 0;
         }
@@ -111,8 +120,8 @@
         }
         #image-div img{
             object-fit: cover;
-            width: 650px;
-            height: 900px;
+            width: 580px;
+            height: 800px;
             border-radius: 71px;
         }
         @media (max-width: 1368px) {
@@ -177,6 +186,14 @@
              <div id="image-div">
                 <img src="/banner.jpg" alt="Image 2">
              </div>
+             <!-- White card -->
+              <div id="white-card">
+                <img src="/check-ink.png" alt="Check image">
+                <div>
+                    <p>Cheaper Alternative</p>
+                    <p style="font-weight: bolder; font-size: 18px;">44% Less per pill</p>
+                </div>
+            </div>
             </div>
     </main>
 </body>
