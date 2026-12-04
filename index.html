@@ -46,6 +46,9 @@
             padding: 30px;
             display: flex;
             flex-direction: row;
+            justify-content: space-between;
+            position: relative;
+            gap: 50px;
         }
         main #left-div h1{
             font-size: 90px;
@@ -77,6 +80,9 @@
             width: 670px;
             margin-top: 50px;
         }
+        #right-div{
+            position: relative;
+        }
         #ink-card{
             background-color: var(--primary);
             color: #fff;
@@ -87,6 +93,10 @@
             align-items: center;
             gap: 40px;
             border-radius: 35px;
+            position: absolute;
+            top: 80px;
+            left: -150px;
+            transform: rotate(-0.6deg);
             
 
         }
@@ -94,6 +104,16 @@
             font-size: 18px;
             padding: 0;
             margin: 0;
+        }
+        #image-div{
+            border-radius: 35px;
+            
+        }
+        #image-div img{
+            object-fit: cover;
+            width: 650px;
+            height: 900px;
+            border-radius: 71px;
         }
         @media (max-width: 1368px) {
             nav div{
@@ -148,7 +168,11 @@
                     <p>MedRX analysis Ready</p>
                     <p>3 Medicines. 3 results found</p>
                 </div>
-              </div>
+            </div>
+            <!-- Image -->
+             <div id="image-div">
+                <img src="/banner.jpg" alt="Image 2">
+             </div>
             </div>
     </main>
 </body>
