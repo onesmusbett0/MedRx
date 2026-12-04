@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Goldman:wght@400;700&display=swap" rel="stylesheet">
+<style>
+        :root{
+            --bg:#72E8ff;
+            --primary:#182644;
+            --secondary:#FF5276;
+            --font-head: "Goldman", sans-serif;
+            --font-body: "Chivo", sans-serif;
+        }
+        body{
+            background:linear-gradient(var(--bg), #ADFBFE);
+            background-repeat: no-repeat;
+            height: 100dvh;
+            color: var(--primary);
+            font-family: var(--font-body);
+            overflow-y: hidden;
+        }
+        nav{
+            display: flex;
+            align-items: center;
+            padding: 30px;
+            padding-bottom: 10px;
+            margin-bottom: 7px;
+            justify-content: space-between;
+            font-family: "Goldman", sans-serif;
+
+        }
+        nav a{
+            text-decoration: none;
+            color: var(--primary);
+
+        }
+        nav div{
+            display: flex;
+            gap: 89px;
+            font-size: 20px;
+        }
+        main{
+            padding: 30px;
+            display: flex;
+            flex-direction: row;
+        }
+        main #left-div h1{
+            font-size: 90px;
+            font-weight: bolder;
+            max-width: 670px;
+        }
+        span{
+            color: var(--secondary);
+        }
+        #label-pill, button{
+            background-color: rgba(255, 255, 255, 0.4);
+            width: 300px;
+            text-align: center;
+            padding: 5px;
+            border-radius: 50px;
+            color: var(--primary);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.8);
+            font-size: 18px;
+        }
+        p{
+            font-size: 24px;
+            max-width: 670px;
+        }
+        #btns{
+            display: flex;
+            flex-direction: row;
+            gap: 90px;
+            width: 670px;
+            margin-top: 50px;
+        }
+        @media (max-width: 1368px) {
+            nav div{
+                gap: 40px;
+            }
+            main{
+                display: flex;
+                flex-direction: column-reverse;
+            }
+            main #left-div h1{
+                font-size: 80px;
+                font-weight: bolder;
+            }
+            #label-pill{
+                font-size: 16px;
+            }
+            p{
+                font-size: 22px;
+                
+            }
+
+        }
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>MEDRX</h1>
+        <div>
+            <a href="">UI/UX Case Study</a>
+            <a href="">Health Tech</a>
+            <a href="">2026</a>
+        </div>
+    </nav>
+    <main>
+        <!-- Left div -->
+         <div id="left-div">
+            <div><p id="label-pill">Family Health. Mobile App</p></div>
+            <h1>Every Family's Prescriptions, <span>decoded.</span></h1>
+            <p>MedRX turns paper descriptions and lab reports  into a private, understandable health record for you and everyone you care for.</p>
+            <div id="btns">
+                <button>Mobile App</button>
+                <button>UX Research</button>
+                <button>Branding</button>
+            </div>
+         </div>
+         <!-- Right Div -->
+    </main>
+</body>
+</html>
